@@ -30,7 +30,7 @@ jobs:
           gradle assembleRelease bundleRelease --no-daemon
         env:
           KS_PASS: ${{ secrets.KS_PASS }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_ALIAS: upload
           KEY_PASS: ${{ secrets.KS_PASS }}
       - uses: actions/upload-artifact@v4
         if: always()
